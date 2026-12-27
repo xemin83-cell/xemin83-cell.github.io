@@ -1,0 +1,8 @@
+[{
+      "relation": ["delegate_permission/common.handle_all_urls"],
+      "target": {
+        "namespace": "android_app",
+        "package_name": "io.github.xemin83_cell.dimiy",
+        "sha256_cert_fingerprints": ["B5:C4:7A:7C:C3:D7:1B:3D:45:43:28:AD:37:00:8A:90:A3:F7:D9:90:71:00:11:D8:DD:36:E5:EE:D0:A3:03:9B"]
+      }
+    }]
